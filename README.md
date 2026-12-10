@@ -2,7 +2,11 @@
 好きな芸能人やキャラクターで理想のクラスを作り、席順をランダムに生成することができるWebアプリです。
 レスポンシブルデザインを採用しており、スマートフォンにも対応しています。
 
-https://school-paradise-generator.netlify.app/
+> [!WARNING]
+> 長期間保守を行っていないため、現在Netlifyでの公開を停止しています。
+
+~~`https://school-paradise-generator.netlify.app/`~~（公開停止中）
+
 ![画面キャプチャ](https://github.com/kanterbury/school_paradise_generator/blob/master/snapshot/2020-05-06_21h52_58.png)
 
 ## 主な技術要素
